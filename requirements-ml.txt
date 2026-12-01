@@ -1,0 +1,2 @@
+# Install separately (large): pip install -r requirements-ml.txt
+tensorflow>=2.15

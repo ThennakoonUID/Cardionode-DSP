@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardionode"
+version = "0.1.0"
+description = "DSP + TinyML ECG abnormality screening, software extension of the CardioNode analog ECG monitor"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "scikit-learn", "opencv-python-headless", "wfdb", "PyWavelets"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

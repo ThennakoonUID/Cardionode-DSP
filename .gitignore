@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
+
+# data and big artefacts (download with scripts/download_data.py)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/*.keras
+models/*.h5
+models/*.npz
+!models/*.tflite
