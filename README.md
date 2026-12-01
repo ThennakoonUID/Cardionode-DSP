@@ -103,9 +103,12 @@ Three-electrode battery-powered ECG: TL074 instrumentation amplifier (gain ≈ 1
 dual-stage 50 Hz notch (actual centre 48.23 Hz), 4th-order Butterworth LPF (88.4 Hz), total gain ≈ 730, ±5 V supply.
 The software notch in this repo compensates the 48.23 Hz offset.
 
-## Team Technonigs
-Thennakoon U.I.D. (240657J) · Pitiduwa S.M. (240518K) · Wanninayake W.M.I.R. (240695X) · Bandara A.H.M.H.N. (240054H)
+## Cardionode-DSP Team
 
+* [Induwara Thennakoon](https://github.com)
+* [Member 2 Name](https://github.com)
+* [Member 3 Name](https://github.com)
+* [Member 4 Name](https://github.com)
 ## License
 MIT, see [LICENSE](LICENSE). Datasets keep their own licences.
 
